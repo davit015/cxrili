@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    
+    table {
+        margin: auto;
+    }
+ td {
+  border:1px solid black;
+  width: 20px;
+  height: 20px
+ }
+.diatomicnonmetal {
+    background-color: #5ead1c
+}
+.noblegas {
+    background-color: #2ac8e3;
+}
+.alkalimetal {
+    background-color: #ee341d;
+}
+.alkalineearthmetal {
+    background-color: #ff7f24;
+}
+.lanthanide{
+    background-color: #7247cc;
+}
+.actinide {
+    background-color: #cc47a2;
+}
+.transitionmetal {
+    background-color: #1b74c6;
+}
+.post-transitionmetal {
+    background-color: #41607f;
+}
+.metalloid {
+    background-color: #b07825;
+}
+.polyatomicnonmetal {
+    background-color: #24e491;
+}
+.unknownchemicalproperties {
+    background-color: #9c9c9c;
+}
+
+</style>
+ <h1 style="text-align: center;">Periodic Table of Elements</h1>
+<body>
+    <table>
+        <tr>
+            <td class="diatomicnonmetal">
+              <div style="text-align: center;">
+               <p><sup>1</sup>H<sup>1.008</sup></p>
+               <p>Hydrogen</p>
+              </div>  
+            </td>
+            <td colspan="16" style="border: none;"></td>
+            <td class="noblegas">
+                <div style="text-align: center;">
+                    <p><sup>2</sup>He<sup>4.0026</sup></p>
+                    <p>Helium</p>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td class="alkalimetal ">
+                <div style="text-align: center;">
+                    <p><sup>3</sup>Li<sup>6.938</sup></p>
+                    <p>lithium</p>
+                </div>
+            </td>
+            <td class="alkalineearthmetal">
+                <div style="text-align: center;">
+                    <p><sup>4</sup>Be<sup>9.012</sup></p>
+                    <p>Beryllium</p>
+                </div>
+            </td>
+            <td colspan="10" style="border: none;"></td>
+            <td class="metalloid">
+                <div style="text-align: center;">
+                    <p><sup>5</sup>B<sup>10.806</sup></p>
+                    <p>Boron</p>
+                </div>
+            </td>
+            <td class="polyatomicnonmetal">
+                <div style="text-align: center;">
+                    <p><sup>6</sup>C<sup>12.0096</sup></p>
+                    <p>Carbon</p>
+                </div>
+            </td>
+            <td class="diatomicnonmetal">
+                <div style="text-align: center;">
+                    <p><sup>7</sup>N<sup>14.0064</sup></p>
+                    <p>Nitrogen</p>
+                </div>
+            </td>
+            <td class="diatomicnonmetal">
+                <div style="text-align: center;">
+                    <p><sup>8</sup>O<sup>15.999</sup></p>
+                    <p>Oxygen</p>
+                </div>
+            </td>
+            <td class="diatomicnonmetal">
+                <div style="text-align: center;">
+                    <p><sup>9</sup>F<sup>18.9980</sup></p>
+                    <p>Fluorine</p>
+                </div>
+            </td>
+            <td class="noblegas">
+                <div style="text-align: center;">
+                   <p><sup>10</sup>Ne<sup>20.1797</sup></p>
+                   <p>Neno</p>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td class="alkalimetal ">
+                <div style="text-align: center;">
+                    <p><sup>11</sup>Na<sup>22.989</sup></p>
+                    <p>Sodium</p>
+                </div>
+            </td>
+            <td class="alkalineearthmetal">
+                <div style="text-align: center;">
+                    <p><sup>12</sup>Mg<sup>24.305</sup></p>
+                    <p>Magneslum</p>
+                </div>
+            </td>
+            <td colspan="10" style="border: none;"></td>
+            <td class="post-transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>13</sup>Al<sup>26.9815</sup></p>
+                    <p>Aluminium</p>
+                </div>
+            </td>
+            <td class="metalloid">
+                <div style="text-align: center;">
+                    <p><sup>14</sup>Si<sup>28.084</sup></p>
+                    <p>Silicon</p>
+                </div>
+            </td>
+            <td class="polyatomicnonmetal">
+                <div style="text-align: center;">
+                    <p><sup>15</sup>P<sup>30.974</sup></p>
+                    <p>Phosphorus</p>
+                </div>
+            </td>
+            <td class="polyatomicnonmetal">
+                <div style="text-align: center;">
+                    <p><sup>16</sup>S<sup>32.059</sup></p>
+                    <p>Sulfur</p>
+                </div>
+            </td>
+            <td class="diatomicnonmetal">
+                <div style="text-align: center;">
+                    <p><sup>17</sup>Cl<sup>35.446</sup></p>
+                    <p>Chlorine</p>
+                </div>
+            </td>
+            <td class="noblegas">
+                <div style="text-align: center;">
+                    <p><sup>18</sup>Ar<sup>39.848</sup></p>
+                    <p>Argon</p>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td class="alkalimetal ">
+                <div style="text-align: center;">
+                    <p><sup>19</sup>K<sup>39.0983</sup></p>
+                    <p>Potassium</p>
+                </div>
+            </td>
+            <td class="alkalineearthmetal">
+                <div style="text-align: center;">
+                    <p><sup>20</sup>Ca<sup>40.078</sup></p>
+                    <p>Calcium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>21</sup>Sc<sup>44.9559</sup></p>
+                    <p>Scandium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>22</sup>Ti<sup>47.867</sup></p>
+                    <p>Titanium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>23</sup>V<sup>50.9415</sup></p>
+                    <p>Vanadium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>24</sup>Cr<sup>51.9961</sup></p>
+                    <p>Chromium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>25</sup>Mn<sup>54.938</sup></p>
+                    <p>Manganese</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>26</sup>Fe<sup>55.845</sup></p>
+                    <p>Iron</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>27</sup>Co<sup>58.933</sup></p>
+                    <p>Cobalt</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>28</sup>Ni<sup>58.6934</sup></p>
+                    <p>Nickel</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>29</sup>Cu<sup>63.546</sup></p>
+                    <p>Copper</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>30</sup>Zn<sup>65.38</sup></p>
+                    <p>Zinc</p>
+                </div>
+            </td>
+            <td class="post-transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>31</sup>Ga<sup>69.723</sup></p>
+                    <p>Gallium</p>
+                </div>
+            </td>
+            <td class="metalloid">
+                <div style="text-align: center;">
+                    <p><sup>32</sup>Ge<sup>72.630</sup></p>
+                    <p>Germanium</p>
+                </div>
+            </td>
+            <td class="metalloid">
+                <div style="text-align: center;">
+                    <p><sup>33</sup>As<sup>74.922</sup></p>
+                    <p>Arsenic</p>
+                </div>
+            </td>
+            <td class="polyatomicnonmetal">
+                <div style="text-align: center;">
+                    <p><sup>34</sup>Se<sup>78.971</sup></p>
+                    <p>Selenium</p>
+                </div>
+            </td>
+            <td class="diatomicnonmetal">
+                <div style="text-align: center;">
+                    <p><sup>35</sup>Br<sup>79.901</sup></p>
+                    <p>Bromine</p>
+                </div>
+            </td>
+            <td class="noblegas">
+                <div style="text-align: center;"> 
+                    <p><sup>36</sup>Kr<sup>83.798</sup></p>
+                    <p>Krypton</p>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td class="alkalimetal ">
+                <div style="text-align: center;">
+                    <p><sup>37</sup>Rb<sup>84.4678</sup></p>
+                    <p>Potassium</p>
+                </div>
+            </td>
+            <td class="alkalineearthmetal">
+                <div style="text-align: center;">
+                    <p><sup>38</sup>Sr<sup>87.62</sup></p>
+                    <p>Strontium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>39</sup>Y<sup>88.9058</sup></p>
+                    <p>Yttrium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>40</sup>Zr<sup>91.224</sup></p>
+                    <p>Zirconium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>41</sup>Nb<sup>92.906</sup></p>
+                    <p>Niobium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>42</sup>Mo<sup>95.95</sup></p>
+                    <p>Molybdenum</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>43</sup>Tc<sup>(98)</sup></p>
+                    <p>Technetium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>44</sup>Ru<sup>101.07</sup></p>
+                    <p>Ruthenium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>45</sup>Rh<sup>102.9055</sup></p>
+                    <p>Rhodium</p> 
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>46</sup>Pd<sup>106.42</sup></p>
+                    <p>Palladium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>47</sup>Ag<sup>107.8682</sup></p>
+                    <p>Cadmium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>48</sup>Cd<sup>112.414</sup></p>
+                    <p>Cadmium</p>
+                </div>
+            </td>
+            <td class="post-transitionmetal"> 
+                <div style="text-align: center;">
+                    <p><sup>49</sup>In<sup>114.818</sup></p>
+                    <p>Indium</p>
+                </div>
+            </td>
+            <td class="post-transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>50</sup>Sn<sup>118.710</sup></p>
+                    <p>Tin</p>
+                </div>
+            </td>
+            <td class="metalloid">
+                <div style="text-align: center;">
+                    <p><sup>51</sup>Sb<sup>121.760</sup></p>
+                    <p>Antimony</p>
+                </div>
+            </td>
+            <td class="metalloid">
+                <div style="text-align: center;">
+                    <p><sup>52</sup>Te<sup>127.60</sup></p>
+                    <p>Tellurium</p>
+                </div>
+            </td>
+            <td class="diatomicnonmetal">
+                <div style="text-align: center;">
+                    <p><sup>53</sup>I<sup>126.904</sup></p>
+                    <p>Iodine</p>
+                </div>
+            </td>
+            <td class="noblegas">
+                <div style="text-align: center;">
+                    <p><sup>54</sup>Xe<sup>131.293</sup></p>
+                    <p>Xenon</p>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td class="alkalimetal ">
+                <div style="text-align: center;">
+                    <p><sup>55</sup>Cs<sup>132.905</sup></p>
+                    <p>Cesium</p>
+                </div>
+            </td>
+            <td class="alkalineearthmetal">
+                <div style="text-align: center;">
+                    <p><sup>56</sup>Ba<sup>137.327</sup></p>
+                    <p>Barium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div>
+                    <p><sup>57-71</sup></p>
+                    <p>Lanthanoids*</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>72</sup>Hf<sup>178.49</sup></p>
+                    <p>Hafnium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>73</sup>Ta<sup>180.948</sup></p>
+                    <p>Tantalum</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>74</sup>W<sup>183.84</sup></p>
+                    <p>Tungsten</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>75</sup>Re<sup>186.207</sup></p>
+                    <p>Rhenium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>76</sup>Os<sup>190.23</sup></p>
+                    <p>Rhenium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>77</sup>Ir<sup>192.217</sup></p>
+                    <p>Iridium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>78</sup>Pt<sup>195.084</sup></p>
+                    <p>Platinum</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>79</sup>Au<sup>196.967</sup></p>
+                    <p>Gold</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>80</sup>Hg<sup>200.592</sup></p>
+                    <p>Mercury</p>
+                </div>
+            </td>
+            <td class="post-transitionmetal">
+                <div style="text-align: center;">
+                   <p><sup>81</sup>Tl<sup>204.382</sup></p>
+                   <p>Thallium</p>  
+                </div>
+            </td>
+            <td class="post-transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>82</sup>Pb<sup>207.2</sup></p>
+                    <p>Lead</p> 
+                </div>
+            </td>
+            <td class="post-transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>83</sup>Bi<sup>208.980</sup></p>
+                    <p>Bismuth</p>
+                </div>
+            </td>
+            <td class="post-transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>84</sup>Po<sup>(209)</sup></p>
+                    <p>Polonium</p>
+                </div>
+            </td>
+            <td class="metalloid">
+                <div style="text-align: center;">
+                    <p><sup>85</sup>At<sup>(210)</sup></p>
+                    <p>A</p>
+                </div>
+            </td>
+            <td class="noblegas">
+                <div style="text-align: center;">
+                    <p><sup>86</sup>Rn<sup>(222)</sup></p>
+                    <p>Radon</p>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td class="alkalimetal ">  
+                <div style="text-align: center;">
+                    <p><sup>87</sup>Ff<sup>(223)</sup></p>
+                    <p>Francium</p>
+                </div>
+            </td>
+            <td class="alkalineearthmetal">
+                <div style="text-align: center;">
+                    <p><sup>88</sup>Ra<sup>(226)</sup></p>
+                    <p>Francium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div>
+                    <p><sup>89-103</sup></p>
+                    <p>Actinoids**</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>104</sup>Rf<sup>(267)</sup></p>
+                    <p>Rutherforfium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>105</sup>Db<sup>(268)</sup></p>
+                    <p>Dubnium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>106</sup>Sg<sup>(269)</sup></p>
+                    <p>Seaborgium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>107</sup>Bh<sup>(270)</sup></p>
+                    <p>Bohrium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>108</sup>Hs<sup>(277)</sup></p>
+                    <p>Hassium</p>
+                </div>
+            </td>
+            <td class="unknownchemicalproperties">
+                <div style="text-align: center;">
+                    <p><sup>109</sup>Mt<sup>(278)</sup></p>
+                    <p>Meitnerium</p>
+                </div>
+            </td>
+            <td class="unknownchemicalproperties">
+                <div style="text-align: center;">
+                    <p><sup>110</sup>Ds<sup>(281)</sup></p>
+                    <p>Darmstadtium</p>
+                </div>
+            </td>
+            <td class="unknownchemicalproperties">
+                <div style="text-align: center;">
+                    <p><sup>111</sup>Rg<sup>(282)</sup></p>
+                    <p>Roentgenium</p>
+                </div>
+            </td>
+            <td class="transitionmetal">
+                <div style="text-align: center;">
+                    <p><sup>112</sup>Cn<sup>(282)</sup></p>
+                    <p>Copernicium</p>
+                </div>
+            </td>
+            <td class="unknownchemicalproperties"> 
+                <div style="text-align: center;">
+                    <p><sup>113</sup>Nh<sup>(286)</sup></p>
+                    <p>Nihonium</p>
+                </div>
+            </td>
+            <td class="unknownchemicalproperties">
+                <div style="text-align: center;">
+                    <p><sup>114</sup>Fl<sup>(290)</sup></p>
+                    <p>Flerovium</p>
+                </div>
+            </td>
+            <td class="unknownchemicalproperties">
+                <div style="text-align: center;">
+                    <p><sup>115</sup>Mc<sup>(290)</sup></p>
+                    <p>Moscovium</p>
+                </div>
+            </td>
+            <td class="unknownchemicalproperties">
+                <div style="text-align: center;">
+                    <p><sup>116</sup>Lv<sup>(293)</sup></p>
+                    <p>Livermorium</p>
+                </div>
+            </td>
+            <td class="unknownchemicalproperties">
+                <div style="text-align: center;">
+                    <p><sup>117</sup>Ts<sup>(294)</sup></p>
+                    <p>Tennessine</p>
+                </div>
+            </td>
+            <td class="unknownchemicalproperties"> 
+                <div style="text-align: center;">
+                    <p><sup>118</sup>Og<sup>(294)</sup></p>
+                    <p>Oganesson</p>
+                </div>
+            </td>
+        </tr>
+         <tr>
+            <td colspan="16" style="border: none;"></td>
+        </tr>
+        <tr>
+            <td style="border: none;"><p>*Lanthanoids</p></td>
+            <td style="border: none;"></td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>57</sup>La<sup>138.905</sup></p>
+                    <p>Lanthanum</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>58</sup>Ce<sup>140.116</sup></p>
+                    <p>Cerium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>59</sup>Pr<sup>140.908</sup></p>
+                    <p>Praseodymium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>60</sup>Nd<sup>144.242</sup></p>
+                    <p>Neodymium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>61</sup>Pm<sup>(145)</sup></p>
+                    <p>Promethium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>62</sup>Sm<sup>150.36</sup></p>
+                    <p>Samarium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>63</sup>Eu<sup>151.964</sup></p>
+                    <p>Europium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>64</sup>Gd<sup>157.25</sup></p>
+                    <p>Gadolinium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>65</sup>Tb<sup>158.925</sup></p>
+                    <p>Terbium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>66</sup>Dy<sup>162.500</sup></p>
+                    <p>Dysprosium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>67</sup>Ho<sup>164.930</sup></p>
+                    <p>Holmium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>68</sup>Er<sup>167.259</sup></p>
+                    <p>Erbium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>69</sup>Tm<sup>168.934</sup></p>
+                    <p>Thulium</p>
+                </div>
+            </td>
+            <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>70</sup>Yb<sup>173.045</sup></p>
+                    <p>Ytterbium</p>
+                </div>
+            </td>
+             <td class="lanthanide">
+                <div style="text-align: center;">
+                    <p><sup>71</sup>Lu<sup>174.9668</sup></p>
+                    <p>Lutetium</p>
+                </div>
+             </td>
+        </tr>
+        <tr>
+            <td style="border: none;"><p>**Actioids</p></td>
+            <td style="border: none;"></td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>89</sup>Ac<sup>(227)</sup></p>
+                    <p>Actinium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>90</sup>Th<sup>232.0377</sup></p>
+                    <p>Thorium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>91</sup>Pa<sup>231.036</sup></p>
+                    <p>Protactinium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>92</sup>U<sup>238.029</sup></p>
+                    <p>Uranium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>93</sup>Np<sup>(237)</sup></p>
+                    <p>neptunium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>94</sup>Pu<sup>(244)</sup></p>
+                    <p>Plutonium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>95</sup>Am<sup>(243)</sup></p>
+                    <p>Americium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>96</sup>Cm<sup>(247)</sup></p>
+                    <p>Curium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>97</sup>Bk<sup>(247)</sup></p>
+                    <p>Berkelium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>98</sup>Cf<sup>(251)</sup></p>
+                    <p>californium</p>
+                </div>
+            </td>
+            <td class="actinide"> 
+                <div style="text-align: center;">
+                    <p><sup>99</sup>Es<sup>(252)</sup></p>
+                    <p>Einsteinium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>100</sup>Fm<sup>(257)</sup></p>
+                    <p>Fermium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>101</sup>Md<sup>(258)</sup></p>
+                    <p>Mendelevium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>102</sup>No<sup>(259)</sup></p>
+                    <p>Nobelium</p>
+                </div>
+            </td>
+            <td class="actinide">
+                <div style="text-align: center;">
+                    <p><sup>103</sup>Lr<sup>(266)</sup></p>
+                    <p>Lawrencium</p>
+                </div>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+
